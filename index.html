@@ -1,0 +1,692 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description"
+    content="Lumière Salon & Spa – Premier luxury hair salon and spa for both men and women. Expert stylists, premium services, and a transformative experience." />
+  <meta name="keywords"
+    content="luxury salon, hair salon, barber, spa, haircut, men salon, women salon, hair coloring, beard grooming" />
+  <title>Lumière Salon & Spa | Premium Hair & Beauty Experience</title>
+  <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;0,700;1,300;1,400&family=Outfit:wght@300;400;500;600;700&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+  <!-- ========== NAVBAR ========== -->
+  <header class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#home" class="nav-logo" id="nav-logo">
+        <span class="logo-icon">✦</span>
+        <span class="logo-text">Style Studio</span>
+      </a>
+      <nav class="nav-links" id="nav-links">
+        <a href="#home" class="nav-link active" id="nav-home">Home</a>
+        <a href="#about" class="nav-link" id="nav-about">About</a>
+        <a href="#services" class="nav-link" id="nav-services">Services</a>
+        <a href="#gallery" class="nav-link" id="nav-gallery">Gallery</a>
+        <a href="#team" class="nav-link" id="nav-team">Our Team</a>
+        <a href="#contact" class="nav-link" id="nav-contact">Contact</a>
+      </nav>
+      <a href="#contact" class="btn-book" id="btn-book-nav">Book Now</a>
+      <button class="hamburger" id="hamburger" aria-label="Toggle navigation">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Mobile Nav Drawer -->
+  <div class="mobile-drawer" id="mobile-drawer">
+    <a href="#home" class="mobile-link" id="mob-home">Home</a>
+    <a href="#about" class="mobile-link" id="mob-about">About</a>
+    <a href="#services" class="mobile-link" id="mob-services">Services</a>
+    <a href="#gallery" class="mobile-link" id="mob-gallery">Gallery</a>
+    <a href="#team" class="mobile-link" id="mob-team">Our Team</a>
+    <a href="#contact" class="mobile-link" id="mob-contact">Contact</a>
+    <a href="#contact" class="btn-book" id="btn-book-mob">Book Now</a>
+  </div>
+
+  <!-- ========== HERO ========== -->
+  <section class="hero" id="home">
+    <div class="hero-bg">
+      <img src="assets/hero_salon.png" alt="Lumière Luxury Salon Interior" class="hero-img" id="hero-image" />
+      <div class="hero-overlay"></div>
+    </div>
+    <div class="hero-content">
+      <p class="hero-eyebrow" id="hero-eyebrow">Premium Salon & Spa Experience</p>
+      <h1 class="hero-title" id="hero-title">
+        Where Beauty<br /><em>Meets Luxury</em>
+      </h1>
+      <p class="hero-subtitle" id="hero-subtitle">
+        Expert styling for <strong>men</strong> & <strong>women</strong> — crafted with artistry, precision, and
+        passion.
+      </p>
+      <div class="hero-cta" id="hero-cta">
+        <a href="#contact" class="btn-primary" id="btn-hero-book">Book Appointment</a>
+        <a href="#services" class="btn-ghost" id="btn-hero-services">Explore Services</a>
+      </div>
+      <div class="hero-stats" id="hero-stats">
+        <div class="stat-item">
+          <span class="stat-num">12+</span>
+          <span class="stat-label">Years Experience</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat-item">
+          <span class="stat-num">5k+</span>
+          <span class="stat-label">Happy Clients</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat-item">
+          <span class="stat-num">20+</span>
+          <span class="stat-label">Expert Stylists</span>
+        </div>
+      </div>
+    </div>
+    <div class="scroll-indicator" id="scroll-indicator">
+      <span>Scroll Down</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- ========== TICKER ========== -->
+  <div class="ticker-wrap" id="ticker-wrap">
+    <div class="ticker-track">
+      <span>✦ Hair Styling</span>
+      <span>✦ Beard Grooming</span>
+      <span>✦ Hair Coloring</span>
+      <span>✦ Spa Treatments</span>
+      <span>✦ Nail Art</span>
+      <span>✦ Skin Care</span>
+      <span>✦ Bridal Packages</span>
+      <span>✦ Kids Haircuts</span>
+      <span>✦ Hair Styling</span>
+      <span>✦ Beard Grooming</span>
+      <span>✦ Hair Coloring</span>
+      <span>✦ Spa Treatments</span>
+      <span>✦ Nail Art</span>
+      <span>✦ Skin Care</span>
+      <span>✦ Bridal Packages</span>
+      <span>✦ Kids Haircuts</span>
+    </div>
+  </div>
+
+  <!-- ========== ABOUT ========== -->
+  <section class="about" id="about">
+    <div class="container">
+      <div class="about-grid">
+        <div class="about-visuals" id="about-visuals">
+          <div class="about-img-main">
+            <img src="assets/gallery_haircut_women.png" alt="Elegant women hairstyling at Lumière Salon"
+              id="about-img-1" />
+            <div class="about-badge" id="about-badge">
+              <span class="badge-num">2012</span>
+              <span class="badge-text">Est.</span>
+            </div>
+          </div>
+          <div class="about-img-side">
+            <img src="assets/gallery_haircut_men.png" alt="Professional men haircut at Lumière Salon"
+              id="about-img-2" />
+          </div>
+          <div class="about-float-card" id="about-float-card">
+            <div class="float-icon">⭐</div>
+            <div class="float-info">
+              <strong>4.9/5</strong>
+              <span>Google Rating</span>
+            </div>
+          </div>
+        </div>
+        <div class="about-content" id="about-content">
+          <p class="section-eyebrow">Our Story</p>
+          <h2 class="section-title">More Than a Salon — <em>A Sanctuary</em></h2>
+          <p class="about-desc">
+            Born from a passion for artistry and the belief that everyone deserves to feel extraordinary,
+            <strong>Lumière Salon & Spa</strong> opened its doors in 2012 with a singular vision: to create a space
+            where beauty and wellness intertwine seamlessly.
+          </p>
+          <p class="about-desc">
+            Our expert team of stylists, colorists, and beauty therapists bring years of international training to every
+            appointment. From precision haircuts to luxurious spa treatments — for <em>both men and women</em> — we
+            deliver transformative experiences tailored to you.
+          </p>
+          <div class="about-features" id="about-features">
+            <div class="feature-item">
+              <div class="feature-icon" id="feat-1">🌿</div>
+              <div>
+                <strong>Premium Products</strong>
+                <p>Only certified, cruelty-free, professional-grade products</p>
+              </div>
+            </div>
+            <div class="feature-item">
+              <div class="feature-icon" id="feat-2">🎓</div>
+              <div>
+                <strong>Certified Experts</strong>
+                <p>Internationally trained & continuously upskilled stylists</p>
+              </div>
+            </div>
+            <div class="feature-item">
+              <div class="feature-icon" id="feat-3">✨</div>
+              <div>
+                <strong>Personalized Care</strong>
+                <p>Every service tailored to your unique needs and style</p>
+              </div>
+            </div>
+          </div>
+          <a href="#contact" class="btn-primary" id="btn-about-book">Book Your Experience</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== SERVICES ========== -->
+  <section class="services" id="services">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-eyebrow">What We Offer</p>
+        <h2 class="section-title">Services <em>For Everyone</em></h2>
+        <p class="section-sub">Premium treatments for men, women, and kids — under one roof</p>
+      </div>
+      <div class="services-tabs" id="services-tabs">
+        <button class="tab-btn active" id="tab-women" data-tab="women">👩 Women</button>
+        <button class="tab-btn" id="tab-men" data-tab="men">👨 Men</button>
+        <button class="tab-btn" id="tab-spa" data-tab="spa">🌸 Spa & Wellness</button>
+      </div>
+      <div class="services-grid" id="services-grid">
+        <!-- Women Services -->
+        <div class="service-panel active" id="panel-women" data-panel="women">
+          <div class="service-card" id="svc-w1">
+            <div class="svc-icon">✂️</div>
+            <h3>Haircut & Styling</h3>
+            <p>Precision cuts, blowouts, and expert styling for all hair types.</p>
+            <span class="svc-price">From ₹499</span>
+          </div>
+          <div class="service-card" id="svc-w2">
+            <div class="svc-icon">🎨</div>
+            <h3>Hair Coloring</h3>
+            <p>Balayage, highlights, full color, and creative hues by master colorists.</p>
+            <span class="svc-price">From ₹1,499</span>
+          </div>
+          <div class="service-card" id="svc-w3">
+            <div class="svc-icon">💆</div>
+            <h3>Hair Treatments</h3>
+            <p>Keratin, deep conditioning, scalp therapy, and smoothing treatments.</p>
+            <span class="svc-price">From ₹899</span>
+          </div>
+          <div class="service-card" id="svc-w4">
+            <div class="svc-icon">💅</div>
+            <h3>Nail & Manicure</h3>
+            <p>Gel nails, nail art, manicure, pedicure, and nail extensions.</p>
+            <span class="svc-price">From ₹599</span>
+          </div>
+          <div class="service-card" id="svc-w5">
+            <div class="svc-icon">💄</div>
+            <h3>Makeup & Bridal</h3>
+            <p>Everyday glam to full bridal makeup with HD and airbrush options.</p>
+            <span class="svc-price">From ₹1,999</span>
+          </div>
+          <div class="service-card" id="svc-w6">
+            <div class="svc-icon">🌸</div>
+            <h3>Threading & Waxing</h3>
+            <p>Precision eyebrow shaping, full-body waxing, and facial threading.</p>
+            <span class="svc-price">From ₹199</span>
+          </div>
+        </div>
+        <!-- Men Services -->
+        <div class="service-panel" id="panel-men" data-panel="men">
+          <div class="service-card" id="svc-m1">
+            <div class="svc-icon">✂️</div>
+            <h3>Haircut & Fade</h3>
+            <p>Classic cuts, modern fades, undercuts, and textured finishes.</p>
+            <span class="svc-price">From ₹299</span>
+          </div>
+          <div class="service-card" id="svc-m2">
+            <div class="svc-icon">🪒</div>
+            <h3>Beard Grooming</h3>
+            <p>Beard trim, shape-up, hot towel straight razor shave.</p>
+            <span class="svc-price">From ₹249</span>
+          </div>
+          <div class="service-card" id="svc-m3">
+            <div class="svc-icon">💆</div>
+            <h3>Head Massage</h3>
+            <p>Deep relaxation scalp and head massage with premium oils.</p>
+            <span class="svc-price">From ₹399</span>
+          </div>
+          <div class="service-card" id="svc-m4">
+            <div class="svc-icon">🎨</div>
+            <h3>Men's Coloring</h3>
+            <p>Natural coloring, highlights, and beard color services.</p>
+            <span class="svc-price">From ₹799</span>
+          </div>
+          <div class="service-card" id="svc-m5">
+            <div class="svc-icon">🧴</div>
+            <h3>Skin & Face Care</h3>
+            <p>Men's facial, clean-up, deep cleansing, and de-tan treatments.</p>
+            <span class="svc-price">From ₹699</span>
+          </div>
+          <div class="service-card" id="svc-m6">
+            <div class="svc-icon">👑</div>
+            <h3>Groom Package</h3>
+            <p>Complete pre-wedding grooming package for the modern groom.</p>
+            <span class="svc-price">From ₹2,499</span>
+          </div>
+        </div>
+        <!-- Spa Services -->
+        <div class="service-panel" id="panel-spa" data-panel="spa">
+          <div class="service-card" id="svc-s1">
+            <div class="svc-icon">🌊</div>
+            <h3>Body Massage</h3>
+            <p>Swedish, deep tissue, aroma, and hot stone massage therapies.</p>
+            <span class="svc-price">From ₹1,299</span>
+          </div>
+          <div class="service-card" id="svc-s2">
+            <div class="svc-icon">✨</div>
+            <h3>Facial Treatments</h3>
+            <p>Anti-aging, brightening, hydrating, and gold facials.</p>
+            <span class="svc-price">From ₹999</span>
+          </div>
+          <div class="service-card" id="svc-s3">
+            <div class="svc-icon">🛁</div>
+            <h3>Body Scrubs & Wraps</h3>
+            <p>Exfoliating coffee scrubs, chocolate wraps, and mud packs.</p>
+            <span class="svc-price">From ₹1,199</span>
+          </div>
+          <div class="service-card" id="svc-s4">
+            <div class="svc-icon">🌿</div>
+            <h3>Ayurvedic Therapy</h3>
+            <p>Shirodhara, Abhyanga, and traditional herbal treatments.</p>
+            <span class="svc-price">From ₹1,899</span>
+          </div>
+          <div class="service-card" id="svc-s5">
+            <div class="svc-icon">💎</div>
+            <h3>Couple's Spa Day</h3>
+            <p>Relaxing spa experience for couples in a private suite setting.</p>
+            <span class="svc-price">From ₹3,999</span>
+          </div>
+          <div class="service-card" id="svc-s6">
+            <div class="svc-icon">🧖</div>
+            <h3>Wellness Rituals</h3>
+            <p>Full-day rejuvenation packages combining multiple therapies.</p>
+            <span class="svc-price">From ₹4,499</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== GALLERY ========== -->
+  <section class="gallery" id="gallery">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-eyebrow">Our Work</p>
+        <h2 class="section-title">The <em>Gallery</em></h2>
+        <p class="section-sub">A glimpse into the transformations we create every day</p>
+      </div>
+      <div class="gallery-grid" id="gallery-grid">
+        <div class="gallery-item gallery-large" id="gal-1">
+          <img src="assets/gallery_haircut_women.png" alt="Elegant women hairstyle at Lumière Salon" />
+          <div class="gallery-overlay">
+            <span class="gallery-tag">Women's Styling</span>
+          </div>
+        </div>
+        <div class="gallery-item" id="gal-2">
+          <img src="assets/gallery_haircut_men.png" alt="Men's precision haircut at Lumière Salon" />
+          <div class="gallery-overlay">
+            <span class="gallery-tag">Men's Cut</span>
+          </div>
+        </div>
+        <div class="gallery-item" id="gal-3">
+          <img src="assets/stylist_female_1.png" alt="Female stylist at Lumière Salon" />
+          <div class="gallery-overlay">
+            <span class="gallery-tag">Expert Styling</span>
+          </div>
+        </div>
+        <div class="gallery-item gallery-tall" id="gal-4">
+          <img src="assets/stylist_male_1.png" alt="Professional barber at Lumière Salon" />
+          <div class="gallery-overlay">
+            <span class="gallery-tag">Barber Art</span>
+          </div>
+        </div>
+        <div class="gallery-item" id="gal-5">
+          <img src="assets/stylist_female_2.png" alt="Beauty specialist at Lumière Salon" />
+          <div class="gallery-overlay">
+            <span class="gallery-tag">Beauty Care</span>
+          </div>
+        </div>
+        <div class="gallery-item" id="gal-6">
+          <img src="assets/hero_salon.png" alt="Lumière Salon luxury interior" />
+          <div class="gallery-overlay">
+            <span class="gallery-tag">Our Space</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== TEAM ========== -->
+  <section class="team" id="team">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-eyebrow">The Artists</p>
+        <h2 class="section-title">Meet Our <em>Specialists</em></h2>
+        <p class="section-sub">Passionate professionals dedicated to bringing your vision to life</p>
+      </div>
+      <div class="team-grid" id="team-grid">
+        <div class="team-card" id="team-1">
+          <div class="team-img-wrap">
+            <img src="assets/stylist_female_1.png" alt="Sofia Mendes - Senior Hair Stylist" id="team-img-1" />
+            <div class="team-social">
+              <a href="#" class="social-btn" id="social-sofia-ig" aria-label="Sofia Instagram">📸</a>
+              <a href="#" class="social-btn" id="social-sofia-fb" aria-label="Sofia Facebook">💼</a>
+            </div>
+          </div>
+          <div class="team-info">
+            <h3 class="team-name">Sofia Mendes</h3>
+            <p class="team-role">Senior Hair Stylist</p>
+            <p class="team-bio">8 years of experience in precision cuts, balayage, and bridal styling. Trained in Paris
+              & Mumbai.</p>
+            <div class="team-specialties">
+              <span class="specialty-tag">Balayage</span>
+              <span class="specialty-tag">Bridal</span>
+              <span class="specialty-tag">Keratin</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="team-card" id="team-2">
+          <div class="team-img-wrap">
+            <img src="assets/stylist_male_1.png" alt="Arjun Sharma - Master Barber" id="team-img-2" />
+            <div class="team-social">
+              <a href="#" class="social-btn" id="social-arjun-ig" aria-label="Arjun Instagram">📸</a>
+              <a href="#" class="social-btn" id="social-arjun-fb" aria-label="Arjun Facebook">💼</a>
+            </div>
+          </div>
+          <div class="team-info">
+            <h3 class="team-name">Arjun Sharma</h3>
+            <p class="team-role">Master Barber</p>
+            <p class="team-bio">10 years crafting perfect fades, beard designs & straight razor shaves. Award-winning
+              barber.</p>
+            <div class="team-specialties">
+              <span class="specialty-tag">Fades</span>
+              <span class="specialty-tag">Beard Art</span>
+              <span class="specialty-tag">Hot Shave</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="team-card" id="team-3">
+          <div class="team-img-wrap">
+            <img src="assets/stylist_female_2.png" alt="Priya Nair - Beauty & Nail Specialist" id="team-img-3" />
+            <div class="team-social">
+              <a href="#" class="social-btn" id="social-priya-ig" aria-label="Priya Instagram">📸</a>
+              <a href="#" class="social-btn" id="social-priya-fb" aria-label="Priya Facebook">💼</a>
+            </div>
+          </div>
+          <div class="team-info">
+            <h3 class="team-name">Priya Nair</h3>
+            <p class="team-role">Beauty & Nail Specialist</p>
+            <p class="team-bio">Certified nail artist and beauty therapist with expertise in gel art, nail extensions &
+              facials.</p>
+            <div class="team-specialties">
+              <span class="specialty-tag">Nail Art</span>
+              <span class="specialty-tag">Facials</span>
+              <span class="specialty-tag">Makeup</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="team-card" id="team-4">
+          <div class="team-img-wrap team-img-placeholder" id="team-img-4-wrap">
+            <div class="placeholder-avatar" id="team-placeholder-4">
+              <span>RS</span>
+            </div>
+            <div class="team-social">
+              <a href="#" class="social-btn" id="social-rahul-ig" aria-label="Rahul Instagram">📸</a>
+              <a href="#" class="social-btn" id="social-rahul-fb" aria-label="Rahul Facebook">💼</a>
+            </div>
+          </div>
+          <div class="team-info">
+            <h3 class="team-name">Rahul Sinha</h3>
+            <p class="team-role">Color Director</p>
+            <p class="team-bio">Internationally certified colorist specializing in creative color, highlights, and
+              corrective work.</p>
+            <div class="team-specialties">
+              <span class="specialty-tag">Color Expert</span>
+              <span class="specialty-tag">Highlights</span>
+              <span class="specialty-tag">Ombré</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== TESTIMONIALS ========== -->
+  <section class="testimonials" id="testimonials">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-eyebrow">Client Love</p>
+        <h2 class="section-title">What They <em>Say</em></h2>
+      </div>
+      <div class="testimonial-slider" id="testimonial-slider">
+        <div class="testimonial-track" id="testimonial-track">
+          <div class="testimonial-card" id="test-1">
+            <div class="stars">⭐⭐⭐⭐⭐</div>
+            <p class="test-text">"Absolutely the best salon experience I've ever had. Sofia transformed my hair
+              completely — I walked out feeling like a new woman! The atmosphere is so luxurious and calming."</p>
+            <div class="test-author">
+              <div class="test-avatar" id="test-av-1">A</div>
+              <div>
+                <strong>Ananya Reddy</strong>
+                <span>Regular Client, 3 Years</span>
+              </div>
+            </div>
+          </div>
+          <div class="testimonial-card" id="test-2">
+            <div class="stars">⭐⭐⭐⭐⭐</div>
+            <p class="test-text">"Arjun is a true artist. My fades have never looked better. Every detail is perfect —
+              the attention, the cleanliness, the results. This is my go-to barber for life."</p>
+            <div class="test-author">
+              <div class="test-avatar" id="test-av-2">K</div>
+              <div>
+                <strong>Karan Mehta</strong>
+                <span>Regular Client, 2 Years</span>
+              </div>
+            </div>
+          </div>
+          <div class="testimonial-card" id="test-3">
+            <div class="stars">⭐⭐⭐⭐⭐</div>
+            <p class="test-text">"Priya did my bridal makeup and nails — I was breathtaking on my wedding day. She
+              understood exactly what I wanted and exceeded every expectation. Worth every penny!"</p>
+            <div class="test-author">
+              <div class="test-avatar" id="test-av-3">M</div>
+              <div>
+                <strong>Meera Pillai</strong>
+                <span>Bridal Client</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="slider-controls" id="slider-controls">
+          <button class="slider-btn" id="slider-prev" aria-label="Previous testimonial">‹</button>
+          <div class="slider-dots" id="slider-dots">
+            <span class="dot active" id="dot-0" data-index="0"></span>
+            <span class="dot" id="dot-1" data-index="1"></span>
+            <span class="dot" id="dot-2" data-index="2"></span>
+          </div>
+          <button class="slider-btn" id="slider-next" aria-label="Next testimonial">›</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== CONTACT ========== -->
+  <section class="contact" id="contact">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-eyebrow">Get In Touch</p>
+        <h2 class="section-title">Book Your <em>Appointment</em></h2>
+        <p class="section-sub">Reserve your spot at Lumière — walk in to a transformation</p>
+      </div>
+      <div class="contact-grid" id="contact-grid">
+        <div class="contact-form-wrap" id="contact-form-wrap">
+          <form class="contact-form" id="contact-form" novalidate>
+            <div class="form-row">
+              <div class="form-group" id="fg-name">
+                <label for="name">Full Name</label>
+                <input type="text" id="name" name="name" placeholder="Your full name" required />
+              </div>
+              <div class="form-group" id="fg-phone">
+                <label for="phone">Phone Number</label>
+                <input type="tel" id="phone" name="phone" placeholder="+91 98765 43210" required />
+              </div>
+            </div>
+            <div class="form-row">
+              <div class="form-group" id="fg-email">
+                <label for="email">Email Address</label>
+                <input type="email" id="email" name="email" placeholder="you@email.com" />
+              </div>
+              <div class="form-group" id="fg-service">
+                <label for="service">Service Required</label>
+                <select id="service" name="service">
+                  <option value="">Select a service</option>
+                  <optgroup label="Women's Services">
+                    <option value="w-haircut">Haircut & Styling</option>
+                    <option value="w-color">Hair Coloring</option>
+                    <option value="w-treatment">Hair Treatment</option>
+                    <option value="w-nail">Nail & Manicure</option>
+                    <option value="w-makeup">Makeup & Bridal</option>
+                  </optgroup>
+                  <optgroup label="Men's Services">
+                    <option value="m-haircut">Haircut & Fade</option>
+                    <option value="m-beard">Beard Grooming</option>
+                    <option value="m-massage">Head Massage</option>
+                    <option value="m-groom">Groom Package</option>
+                  </optgroup>
+                  <optgroup label="Spa & Wellness">
+                    <option value="s-massage">Body Massage</option>
+                    <option value="s-facial">Facial Treatment</option>
+                    <option value="s-couple">Couple's Spa Day</option>
+                  </optgroup>
+                </select>
+              </div>
+            </div>
+            <div class="form-row">
+              <div class="form-group" id="fg-date">
+                <label for="date">Preferred Date</label>
+                <input type="date" id="date" name="date" />
+              </div>
+              <div class="form-group" id="fg-time">
+                <label for="time">Preferred Time</label>
+                <select id="time" name="time">
+                  <option value="">Select time slot</option>
+                  <option value="10:00">10:00 AM</option>
+                  <option value="11:00">11:00 AM</option>
+                  <option value="12:00">12:00 PM</option>
+                  <option value="13:00">01:00 PM</option>
+                  <option value="14:00">02:00 PM</option>
+                  <option value="15:00">03:00 PM</option>
+                  <option value="16:00">04:00 PM</option>
+                  <option value="17:00">05:00 PM</option>
+                  <option value="18:00">06:00 PM</option>
+                </select>
+              </div>
+            </div>
+            <div class="form-group" id="fg-message">
+              <label for="message">Special Requests</label>
+              <textarea id="message" name="message" rows="3"
+                placeholder="Any special requests or notes for our team..."></textarea>
+            </div>
+            <button type="submit" class="btn-primary btn-full" id="btn-submit">✦ Book My Appointment</button>
+            <p class="form-note" id="form-note">We'll confirm your booking via WhatsApp or call within 30 minutes.</p>
+          </form>
+          <div class="form-success" id="form-success" style="display:none;">
+            <div class="success-icon">✅</div>
+            <h3>Booking Requested!</h3>
+            <p>Thank you! We'll reach out to confirm your appointment shortly.</p>
+            <button class="btn-primary" id="btn-book-again"
+              onclick="document.getElementById('form-success').style.display='none'; document.getElementById('contact-form').style.display='flex';">Book
+              Another</button>
+          </div>
+        </div>
+
+        <div class="contact-info" id="contact-info">
+          <div class="info-card" id="info-hours">
+            <div class="info-icon">🕐</div>
+            <h4>Opening Hours</h4>
+            <p>Monday – Saturday: <strong>10:00 AM – 8:00 PM</strong></p>
+            <p>Sunday: <strong>11:00 AM – 6:00 PM</strong></p>
+          </div>
+          <div class="info-card" id="info-location">
+            <div class="info-icon">📍</div>
+            <h4>Location</h4>
+            <p>12, Prestige Avenue, Near City Mall<br />Bengaluru, Karnataka – 560001</p>
+          </div>
+          <div class="info-card" id="info-contact">
+            <div class="info-icon">📞</div>
+            <h4>Contact Us</h4>
+            <p>Phone: <a href="tel:+919876543210">+91 98765 43210</a></p>
+            <p>Email: <a href="mailto:hello@lumieresalon.in">hello@lumieresalon.in</a></p>
+            <p>WhatsApp: <a href="https://wa.me/919876543210">Chat with us</a></p>
+          </div>
+          <div class="info-social" id="info-social">
+            <a href="#" class="social-pill" id="social-insta" aria-label="Instagram">📸 Instagram</a>
+            <a href="#" class="social-pill" id="social-fb" aria-label="Facebook">📘 Facebook</a>
+            <a href="#" class="social-pill" id="social-yt" aria-label="YouTube">▶️ YouTube</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="footer" id="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand" id="footer-brand">
+          <a href="#home" class="nav-logo footer-logo">
+            <span class="logo-icon">✦</span>
+            <span class="logo-text">Style Studio</span>
+          </a>
+          <p class="footer-desc">Where beauty meets artistry. Your transformation begins here.</p>
+        </div>
+        <div class="footer-links" id="footer-links">
+          <h5>Quick Links</h5>
+          <a href="#home">Home</a>
+          <a href="#about">About</a>
+          <a href="#services">Services</a>
+          <a href="#gallery">Gallery</a>
+          <a href="#team">Team</a>
+          <a href="#contact">Book Now</a>
+        </div>
+        <div class="footer-services-list" id="footer-services-list">
+          <h5>Services</h5>
+          <a href="#services">Women's Salon</a>
+          <a href="#services">Men's Grooming</a>
+          <a href="#services">Spa & Wellness</a>
+          <a href="#services">Nail Studio</a>
+          <a href="#services">Bridal Packages</a>
+        </div>
+        <div class="footer-contact-col" id="footer-contact-col">
+          <h5>Visit Us</h5>
+          <p>12, Prestige Avenue<br />Bengaluru – 560001</p>
+          <p>📞 +91 98765 43210</p>
+          <p>📧 hello@lumieresalon.in</p>
+        </div>
+      </div>
+      <div class="footer-bottom" id="footer-bottom">
+        <p>© 2024 Lumière Salon & Spa. All rights reserved.</p>
+        <p>Made with ✦ for beauty lovers</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
